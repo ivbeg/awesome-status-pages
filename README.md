@@ -154,7 +154,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [WebGazer](https://www.webgazer.io) - Uptime monitoring, cron job monitoring and hosted status pages.
 * [Xitoring](https://xitoring.com) - Uptime monitoring, Server monitoring, built-in hosted status pages.
 * [DownForAI](https://downforai.com) - Status page aggregator for AI services with real-time monitoring of 800+ AI tools and APIs (OpenAI, Anthropic, Gemini, Groq, Midjourney, etc.). Free public API and SVG status badges.
-
+* [Status Page & Outage Banner for Jira Service Management](https://marketplace.atlassian.com/apps/1274378094) - status page and portal banner inside the JSM help center; free up to 3 agents.
 ## Public Status Pages
 * [Absurd Design](https://status.absurd.design/) - Absurd Design status
 * [Adobe System Status](https://status.adobe.com/) - Adobe services status
