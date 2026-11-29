@@ -88,6 +88,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [AppBeat Monitoring](https://www.appbeat.io/) - uptime monitoring with integrated status page
 * ~~[Asserted.io](https://asserted.io) - uptime tests written in Mocha~~ *(Discontinued)*
 * [Odown](https://odown.io) - Public Status Pages with built-in monitoring for websites and APIs
+* [Beamfar](https://beamfar.com/features/status-pages) - Two-region EU website uptime monitoring, SSL/DNS/SEO and external security alerts, and branded public status pages (permanent Free plan included).
 * [Better Stack](https://betterstack.com/status-page) - Uptime monitoring, on-call alerting, and status pages
 * [Checkly](https://www.checklyhq.com) - API & E2E monitoring platform
 * ~~[Chirp](https://getchirp.dev) - Monitoring and status pages for indie hackers and small teams, with uptime checks, incident management, and email notifications~~ *(Discontinued)*
