@@ -82,6 +82,7 @@ Awesome list of status pages opensource software, online services, and public st
 
 ## Services
 * [AdminLabs Statuspage](https://www.adminlabs.com/status-page/)
+* [AI Status](https://ai-status.app) - Status of 9 AI APIs (OpenAI, Anthropic, Gemini, DeepSeek, Mistral, Groq and more) on one page: a keyless ping to each API endpoint every minute, shown next to the official status page. 90-day uptime history, web push alerts, 8 languages. Free, no sign-up.
 * [Alerty Monitoring](https://www.alerty.ai) - APM & monitoring for your app and the services it depends on, with agents that help you debug.
 * [API Status Check](https://apistatuscheck.com) - Real-time status monitoring for 188+ third-party APIs (OpenAI, Stripe, AWS, GitHub, etc.) with free dashboard and alert tiers
 * [APIStatus.watch](https://apistatus.watch) - Status page aggregator for 110+ developer APIs and cloud services, with incident history, free email alerts, RSS feeds and embeddable status badges.
