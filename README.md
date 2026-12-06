@@ -26,6 +26,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [Hosting and Cloud](#hosting-and-cloud)
 
 ## Opensource
+* [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) - Open-source Model Context Protocol server that aggregates live operational status, component health, and active incidents across OpenAI, Anthropic, and Vercel with zero API keys. MIT.
 * [AIWatch](https://github.com/bentleypark/aiwatch) - Open-source dashboard for monitoring third-party AI services (31 services including Claude, OpenAI, Gemini, Mistral, Groq) with reliability scoring, incident analysis, and Discord/Slack alerts. Built on Cloudflare Workers + KV. Live demo at https://ai-watch.dev. AGPL-3.0.
 * [aPulse](https://github.com/ybouane/aPulse) - A One-File Nodejs Server Status Monitoring Tool.
 * [Cachet](https://cachethq.io/) - Laravel based status page system for everyone. [3.x coming soon](https://github.com/cachethq/cachet/discussions/4342).
