@@ -143,6 +143,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [StatusRay](https://statusray.com) - Status Pages ( Public & Private ) with built-in Website Monitoring.
 * [StatusTicker](https://statusticker.com) - Aggregated service provider incident and outage monitoring
 * [TaskCall](http://taskcallapp.com/) - Offers status page along with incident response management.
+* [Termalin](https://termal.in/server-monitoring/) - Server monitoring with website and port checks from 10 locations, a route trace that shows where an outage happens, and hosted status pages with incidents, maintenance and an Atom feed. Free plan includes 1 status page.
 * [UpDown.io](https://updown.io/) - uptime monitoring with flexible status with rest api
 * [UpReport](https://up.report/free-status-page) - Free status page, uptime monitoring, and alerting for early-stage products
 * [Uptime.com](https://uptime.com) - Website Monitoring, Status Pages (Private & Public) and Incident Management.
