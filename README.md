@@ -154,6 +154,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [WebGazer](https://www.webgazer.io) - Uptime monitoring, cron job monitoring and hosted status pages.
 * [Xitoring](https://xitoring.com) - Uptime monitoring, Server monitoring, built-in hosted status pages.
 * [DownForAI](https://downforai.com) - Status page aggregator for AI services with real-time monitoring of 800+ AI tools and APIs (OpenAI, Anthropic, Gemini, Groq, Midjourney, etc.). Free public API and SVG status badges.
+* [Upwatchly](https://upwatchly.com/en/) - Hosted status pages with incident updates and maintenance windows, plus built-in uptime, Playwright and cron monitoring. Free plan includes 1 status page.
 
 ## Public Status Pages
 * [Absurd Design](https://status.absurd.design/) - Absurd Design status
