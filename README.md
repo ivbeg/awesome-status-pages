@@ -221,6 +221,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [Trakt](https://status.trakt.tv) - Trakt status page
 * [Twitter API Status](https://api.twitterstat.us/) - Twitter API status page
 * [Udemy](https://status.udemy.com/) - Udemy status page
+* [Upwatchly](https://status.upwatchly.com/) - Upwatchly status page
 * [Vkontakte platform status](https://vk.com/dev.php?method=health) - Vkontakte (Russian based major social network) status page
 * [WebGazer service status](https://status.webgazer.io) - WebGazer status page
 * [Wikimedia status](https://www.wikimediastatus.net/) - Wikimedia status page
